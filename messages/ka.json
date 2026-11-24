@@ -50,6 +50,7 @@
       "professional": "პროფესიული"
     },
     "featured": "რჩეული",
+    "companyWork": "შექმნილია {company}-ის გუნდში მუშაობისას",
     "filterProjects": "პროექტების ფილტრები და ძიება",
     "filterByCategory": "კატეგორიით გაფილტვრა",
     "searchLabel": "პროექტების ძიება",

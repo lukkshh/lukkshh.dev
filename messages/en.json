@@ -50,6 +50,7 @@
       "professional": "Professional"
     },
     "featured": "Featured",
+    "companyWork": "Built as part of the {company} team",
     "filterProjects": "Project filters and search",
     "filterByCategory": "Filter by category",
     "searchLabel": "Search projects",

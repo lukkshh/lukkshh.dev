@@ -42,6 +42,11 @@ export default function ProjectCard({ project, featured = false }: { project: Pr
         <h2 className={`mt-4 font-bold leading-tight text-white ${featured ? "text-2xl sm:text-3xl" : "text-xl sm:text-2xl"}`}>
           <Link className="rounded-sm transition-colors hover:text-[var(--projects-accent)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-[var(--projects-accent)]" href={href} translate="no" onClick={() => trackOpen("title")}>{project.name[lang]}</Link>
         </h2>
+        {project.employer ? (
+          <p className="mt-1.5 text-xs leading-relaxed text-[var(--projects-muted)] sm:text-sm">
+            {t("companyWork", { company: project.employer })}
+          </p>
+        ) : null}
         <ul className="mt-3 flex flex-wrap gap-1.5" aria-label={t("technologies")}>
           {project.technologies.slice(0, featured ? 10 : 5).map((technology) => (
             <li className="rounded-full bg-[var(--projects-tag)] px-2.5 py-1 text-[11px] text-[var(--projects-tag-text)] sm:text-xs" key={technology} translate="no">{technology}</li>

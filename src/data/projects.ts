@@ -12,6 +12,7 @@ export type Project = {
   summary: ProjectLocaleText;
   description: ProjectLocaleText;
   category: ProjectCategory;
+  employer?: string;
   image: string;
   technologies: string[];
   role?: ProjectLocaleText;
@@ -89,6 +90,7 @@ export const projects = [
       ka: "TT.ge შემქმნელებს საშუალებას აძლევს, გამოაქვეყნონ კონტენტი და მხარდამჭერებს პირდაპირ დაუკავშირდნენ. Rowix-ში ვმუშაობდი პლატფორმის frontend-ზე: გუნდთან ერთად ვქმნიდი ინტერაქტიულ ფუნქციებსა და მრავალჯერ გამოყენებად კომპონენტებს.",
     },
     category: "professional",
+    employer: "Rowix",
     image: "/images/projects/rp1.png",
     technologies: [
       "SvelteKit",
@@ -134,6 +136,7 @@ export const projects = [
       ka: "Bibo ოჯახებს ბავშვის ფოტოებისა და ისტორიის ილუსტრირებულ წიგნად ქცევაში ეხმარება. Rowix-ში გუნდთან ერთად ვიმუშავე წიგნის შექმნის frontend flow-სა და აპლიკაციის სხვა გვერდებზე.",
     },
     category: "professional",
+    employer: "Rowix",
     image: "/images/projects/rp2.png",
     technologies: ["Next.js", "SASS", "TypeScript", "BOG Payments"],
     role: {
