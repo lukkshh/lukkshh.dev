@@ -70,6 +70,7 @@ const Header = (): JSX.Element => {
       href: isPortfolioPage ? "#projects" : `${isEn ? "" : "/ka"}/projects`,
       label: t("Projects"),
     },
+    { href: "https://blog.lukkshh.dev/", label: "Blog" },
   ];
 
   const handleNavClick = (
@@ -234,18 +235,23 @@ const Header = (): JSX.Element => {
               >
                 <a
                   href={link.href}
+                  {...(link.href.startsWith("https://")
+                    ? { target: "_blank", rel: "noreferrer" }
+                    : {})}
                   className={`transition-colors duration-200 hover:text-[#CBACF9] ${
                     highlightedLink === link.href
                       ? "text-[#CBACF9]"
                       : "text-white"
                   }`}
-                  onClick={(e) =>
-                    handleNavClick(
-                      e,
-                      link.href,
-                      link.href === "#experience" || link.href === "#projects" ? 160 : 140,
-                    )
-                  }
+                  onClick={(e) => {
+                    if (!link.href.startsWith("https://")) {
+                      handleNavClick(
+                        e,
+                        link.href,
+                        link.href === "#experience" || link.href === "#projects" ? 160 : 140,
+                      );
+                    }
+                  }}
                 >
                   {link.label}
                 </a>
@@ -309,19 +315,26 @@ const Header = (): JSX.Element => {
                   >
                     <a
                       href={link.href}
+                      {...(link.href.startsWith("https://")
+                        ? { target: "_blank", rel: "noreferrer" }
+                        : {})}
                       className={`transition-colors duration-200 hover:text-[#CBACF9] ${
                         highlightedLink === link.href
                           ? "text-[#CBACF9]"
                           : "text-white"
                       }`}
-                      onClick={(e) =>
+                      onClick={(e) => {
+                        if (link.href.startsWith("https://")) {
+                          setMenuOpen(false);
+                          return;
+                        }
                         handleNavClick(
                           e,
                           link.href,
                           link.href === "#experience" || link.href === "#projects" ? 90 : 50,
                           true,
-                        )
-                      }
+                        );
+                      }}
                     >
                       {link.label}
                     </a>
