@@ -7,7 +7,7 @@ export const metadata: Metadata = {
 
 export default function NotFound() {
   return (
-    <main className="relative isolate flex min-h-dvh items-center justify-center overflow-hidden bg-[#000319] px-6 py-16 text-white">
+    <main className="relative isolate flex min-h-dvh items-center justify-center overflow-hidden px-6 py-16 text-white">
       <div
         aria-hidden="true"
         className="absolute inset-0 -z-20 bg-[url(/images/grid-pattern.svg)] bg-center opacity-40"

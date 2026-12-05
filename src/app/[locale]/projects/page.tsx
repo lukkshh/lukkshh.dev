@@ -90,7 +90,7 @@ export default async function ProjectsPage({
   if (type) query.set("type", type);
   if (search) query.set("q", search);
   return (
-    <div className="projects-theme relative isolate min-h-screen overflow-hidden bg-[var(--projects-canvas)] text-white">
+    <div className="projects-theme relative isolate min-h-screen overflow-hidden text-white">
       <a
         href="#main-content"
         className="sr-only z-50 rounded-lg bg-[var(--projects-accent)] px-4 py-3 text-[var(--projects-accent-foreground)] focus:fixed focus:left-4 focus:top-4 focus:not-sr-only active:scale-[0.98]"

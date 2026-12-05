@@ -60,7 +60,7 @@ export default async function ProjectPage({ params }: PageProps) {
   setRequestLocale(locale);
 
   return (
-    <div className="projects-theme relative isolate min-h-screen overflow-hidden bg-[var(--projects-canvas)] text-white">
+    <div className="projects-theme relative isolate min-h-screen overflow-hidden text-white">
       <div
         aria-hidden="true"
         className="pointer-events-none absolute inset-0 -z-20 bg-[url(/images/grid-pattern.svg)] bg-top opacity-25"

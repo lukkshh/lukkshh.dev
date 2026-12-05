@@ -4,7 +4,7 @@ import { getLocale, getMessages } from "next-intl/server";
 import { preload } from "react-dom";
 import SmoothScroll from "../components/SmoothScroll";
 import AnalyticsInitializer from "../components/AnalyticsInitializer";
-import WinterSnowfall from "../components/WinterSnowfall";
+import Winter from "../components/Winter";
 import { getSiteUrl } from "../lib/site";
 import "lenis/dist/lenis.css";
 import "./globals.css";
@@ -93,8 +93,10 @@ export default async function RootLayout({
       >
         <NextIntlClientProvider locale={locale} messages={messages}>
           <AnalyticsInitializer />
-          <WinterSnowfall />
-          <SmoothScroll>{children}</SmoothScroll>
+          <Winter />
+          <SmoothScroll>
+            <div className="relative z-10">{children}</div>
+          </SmoothScroll>
         </NextIntlClientProvider>
       </body>
     </html>
